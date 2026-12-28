@@ -1,0 +1,1 @@
+# staackyz-life-installer
